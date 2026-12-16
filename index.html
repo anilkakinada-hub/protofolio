@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kakinada Anil | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="logo">Kakinada Anil<span>.</span></a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Switch theme">
+          ☀️
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero container">
+      <div class="hero-content reveal">
+        <span class="badge">ECE Student &bull; Aspiring Software Development Engineer</span>
+        <h1>Hi, I'm <span class="gradient-text">Kakinada Anil</span>.<br />I build Python &amp; SQL solutions.</h1>
+        <p class="hero-sub">
+          Detail-oriented Electronics &amp; Communication Engineering student at SRIT Anantapur, skilled in Python, C, SQL, MySQL, NumPy, Pandas, and Data Structures.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+
+      <!-- Right-side Animated Greeting Avatar -->
+      <div class="hero-visual">
+        <div class="avatar-greeting" id="avatar-greeting" role="button" tabindex="0" aria-label="Say hello to Kakinada Anil">
+          <div class="greeting-bubble" id="greeting-bubble">
+            <span id="greeting-text">Hi there! Welcome</span>
+            <span class="wave-hand" aria-hidden="true">👋</span>
+          </div>
+
+          <div class="avatar-stage">
+            <div class="avatar-glow" aria-hidden="true"></div>
+            <div class="avatar-ring">
+              <img
+                src="avatar.jpg"
+                alt="Illustrated portrait of Kakinada Anil greeting visitors"
+                class="avatar-img"
+              />
+            </div>
+            <div class="wave-badge" aria-hidden="true">
+              <span class="wave-hand">👋</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Skills Section -->
+    <section id="about" class="section container reveal">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am a detail-oriented Electronics &amp; Communication Engineering student from Anantapur district, Andhra Pradesh, seeking an entry-level Software Development Engineer role to apply my programming and database management skills.
+          </p>
+          <p>
+            <strong>Education:</strong><br />
+            &bull; <strong>B.Tech in Electronics &amp; Communication Engineering</strong> — SRIT Anantapur (CGPA: 7.9, Expected Graduation: 2028)<br />
+            &bull; <strong>Intermediate (MPC)</strong> — Narayan Junior College, Kadapa (89.3%, 2024)
+          </p>
+          <p>
+            <strong>Languages:</strong> Telugu (Native), English (Professional proficiency)
+          </p>
+        </div>
+
+        <div class="skills-card">
+          <h3>Technical Skills</h3>
+          <div class="skills-list">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">NumPy</span>
+            <span class="skill-tag">Pandas</span>
+            <span class="skill-tag">DBMS</span>
+            <span class="skill-tag">Data Structures</span>
+            <span class="skill-tag">OOP</span>
+            <span class="skill-tag">VSCode</span>
+            <span class="skill-tag">GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container reveal">
+      <div class="section-header">
+        <h2 class="section-title">Projects</h2>
+        <div class="filter-group" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="python-mysql">Python &amp; MySQL</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="python-mysql">
+          <div class="project-thumb">01</div>
+          <div class="project-body">
+            <h3>Student Attendance Management System</h3>
+            <p>Developed a system to manage student attendance and automatically calculate attendance percentage using Python and MySQL.</p>
+            <div class="project-tags">
+              <span>Python</span><span>MySQL</span><span>DBMS</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="python-mysql">
+          <div class="project-thumb">02</div>
+          <div class="project-body">
+            <h3>College Placement Management System</h3>
+            <p>Developed a system to manage student, company, eligibility, and placement records using Python and MySQL.</p>
+            <div class="project-tags">
+              <span>Python</span><span>MySQL</span><span>SQL</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container reveal">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p>Looking for entry-level Software Development Engineer opportunities or project collaborations. Feel free to reach out!</p>
+          <ul class="social-links">
+            <li><a href="mailto:anilkakinada96@gmail.com">anilkakinada96@gmail.com</a></li>
+            <li><a href="tel:+919063604796">+91 9063604796</a></li>
+            <li>Anantapur district, Andhra Pradesh</li>
+            <li><a href="https://leetcode.com/u/Anil__kakinada/" target="_blank" rel="noopener">LeetCode Profile ↗</a></li>
+            <li><a href="https://www.geeksforgeeks.org/profile/anilkakivlju" target="_blank" rel="noopener">GeeksforGeeks Profile ↗</a></li>
+            <li><a href="https://www.codechef.com/users/anil_rogue_96" target="_blank" rel="noopener">CodeChef Profile ↗</a></li>
+            <li><a href="https://skillboutvisualize.web.app/u/dFfDDdGJbEcqD2QE6jqhqLui0sC3" target="_blank" rel="noopener">SkillBout Profile ↗</a></li>
+          </ul>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your opportunity or project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Kakinada Anil. All rights reserved.</p>
+      <a href="#home" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
